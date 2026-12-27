@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Is $16a+5$ always",
+      "id": "index",
+      "lean_fragment": "∀ a : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Working over the integers.",
+      "id": "integers",
+      "lean_fragment": "∃ x y z : ℤ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "16a+5",
+      "id": "progression",
+      "lean_fragment": "16 * (a : ℤ) + 5",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x^2+y^2+z^4",
+      "id": "powers",
+      "lean_fragment": "x ^ 2 + y ^ 2 + z ^ 4",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-8a116644da88eb0f35138b7b1186f86287c116e5",
+  "reading": {
+    "en": {
+      "contribution": "Which residue classes allow a representation with just one fourth power and two squares? This question singles out the positive integers congruent to five modulo sixteen.",
+      "credit": "joro posed the question and reported a finite search on MathOverflow. Yaakov Baruch and Will Jagy reported further computations in the comments.",
+      "motivation": "The integer twenty two cannot be represented in this way. The residue condition in this question leaves that example out. A successful search over an initial interval still leaves infinitely many indices to consider.",
+      "statement": "For every nonnegative integer $a$, are there integers $x,y,z$ such that\n$$16a+5=x^2+y^2+z^4\\,?$$",
+      "title": "Is every positive integer congruent to five modulo sixteen a sum of two squares and a fourth power?"
+    },
+    "zh": {
+      "contribution": "只用一个四次幂和两个平方，能表示哪些剩余类的全部正整数？本题专问模十六余五的情形。",
+      "credit": "joro 在 MathOverflow 提出此问并报告有限范围的检验。Yaakov Baruch 和 Will Jagy 在评论中另行报告了计算结果。",
+      "motivation": "二十二不能写成这样的和，但它不在题目指定的剩余类中。即使开头整段都能找到表示，后面仍有无穷多个下标要考虑。",
+      "statement": "对每个非负整数 $a$，是否都存在整数 $x,y,z$，使得\n$$16a+5=x^2+y^2+z^4\\,?$$",
+      "title": "模十六余五的正整数都能写成两个平方与一个四次幂之和吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-223850-D974-JoroTwoSquaresAndOneFourthPowerModuloSixteen",
+  "review_scope": {
+    "boundary_cases": "The index begins at zero. Negative indices would give negative numbers, inconsistent with the reported range and the sum of even powers. Zero is allowed in any of the three positions. Equal witnesses are allowed and there is no upper limit on the index.",
+    "correspondence": {
+      "conclusion": "There exist three integers whose first two squares and last fourth power sum to the specified term.",
+      "correspondence": "The universal quantifier on a natural index runs through exactly the intended progression. The cast to the integers makes the equality an integer equality. The three existential quantifiers follow the index so the witnesses may depend on it. The two exponents of two and one exponent of four are fixed. The finite search and the probability heuristic impose no additional hypotheses.",
+      "definitions": "The index is a nonnegative integer. The progression runs through all positive integers with residue five modulo sixteen. Each witness may be any integer.",
+      "hypotheses": "For every natural index, including zero, with no restriction on the prime factors of the corresponding positive integer.",
+      "reviewer": "site-review-mA-tyFJHDQJ-TkSDFd0wPNYywXYvODty5gRIEhE-PkE",
+      "scope": "The index begins at zero. Negative indices would give negative numbers, inconsistent with the reported range and the sum of even powers. Zero is allowed in any of the three positions. Equal witnesses are allowed and there is no upper limit on the index.",
+      "source_statement": "For every nonnegative integer $a$, are there integers $x,y,z$ such that\n$$16a+5=x^2+y^2+z^4\\,?$$"
+    },
+    "dependencies": "Natural indices, inclusion of naturals in the integers, integer addition and multiplication, and natural powers of integers.",
+    "domains": "The index is a nonnegative integer. The progression runs through all positive integers with residue five modulo sixteen. Each witness may be any integer.",
+    "nonvacuity": "Five is the sum of the squares of one and two and the fourth power of zero. Twenty one uses the same two squares and the fourth power of two.",
+    "preparer": "site-publication-8a116644da88eb0f35138b7b1186f86287c116e5",
+    "reviewer": "site-review-mA-tyFJHDQJ-TkSDFd0wPNYywXYvODty5gRIEhE-PkE",
+    "source_sha256": "a9a7ea2333935544e612320bd9dae34ba47abf4d05b06b31b4e9d68297767500",
+    "target_digest": "5521e10ab9abf2265c4ec335fdef1778527dec36b4a7f44dbc142a539d4428e3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "joro"
+    ],
+    "locator": "MathOverflow question 446506, first revision, opening sentence, reported range and Q1.",
+    "path": "README.md",
+    "prior_credit": "joro posed the question and reported a finite search on MathOverflow. Yaakov Baruch and Will Jagy reported further computations in the comments.",
+    "revision": "8a116644da88eb0f35138b7b1186f86287c116e5",
+    "sha256": "a9a7ea2333935544e612320bd9dae34ba47abf4d05b06b31b4e9d68297767500"
+  },
+  "source_digest": "a9a7ea2333935544e612320bd9dae34ba47abf4d05b06b31b4e9d68297767500",
+  "sources": {
+    "README.md": {
+      "sha256": "a9a7ea2333935544e612320bd9dae34ba47abf4d05b06b31b4e9d68297767500"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Int.Basic\n\ndef wishpool_target_prop : Prop :=\n  ∀ a : ℕ, ∃ x y z : ℤ, 16 * (a : ℤ) + 5 = x ^ 2 + y ^ 2 + z ^ 4\n",
+    "state": "preparing",
+    "target_digest": "5521e10ab9abf2265c4ec335fdef1778527dec36b4a7f44dbc142a539d4428e3"
+  },
+  "target_id": "proposition"
+}

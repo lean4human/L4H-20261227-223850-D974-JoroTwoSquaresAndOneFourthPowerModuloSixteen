@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index zero is included and the witnesses may be zero or negative.",
+      "clause": "index",
+      "conclusion": "The scope covers every positive member of the progression.",
+      "definitions": "The natural index gives the positive progression beginning at five.",
+      "dependencies": "The target uses integer arithmetic and natural powers.",
+      "hypotheses": "There is no upper bound on the index.",
+      "nonvacuity": "At index zero the witnesses one, two and zero satisfy the equation.",
+      "quantifiers": "Every natural index is quantified.",
+      "scope_and_credit": "The first revision of the MathOverflow question by joro supplies the quantified claim. The two credited comments describe further finite computations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is included and the witnesses may be zero or negative.",
+      "clause": "integers",
+      "conclusion": "The sum of the indicated even powers must equal the progression value.",
+      "definitions": "All three witnesses have integer type.",
+      "dependencies": "The target uses integer arithmetic and natural powers.",
+      "hypotheses": "Zero and negative values are allowed.",
+      "nonvacuity": "At index zero the witnesses one, two and zero satisfy the equation.",
+      "quantifiers": "Three integer witnesses are existentially quantified.",
+      "scope_and_credit": "The first revision of the MathOverflow question by joro supplies the quantified claim. The two credited comments describe further finite computations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is included and the witnesses may be zero or negative.",
+      "clause": "progression",
+      "conclusion": "The left side ranges over exactly the requested progression.",
+      "definitions": "Sixteen times the integer cast of the natural index plus five is used.",
+      "dependencies": "The target uses integer arithmetic and natural powers.",
+      "hypotheses": "The cast preserves the nonnegative input and introduces no modular truncation.",
+      "nonvacuity": "At index zero the witnesses one, two and zero satisfy the equation.",
+      "quantifiers": "The left side depends only on the universal index.",
+      "scope_and_credit": "The first revision of the MathOverflow question by joro supplies the quantified claim. The two credited comments describe further finite computations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is included and the witnesses may be zero or negative.",
+      "clause": "powers",
+      "conclusion": "The equality uses exactly two squares and one fourth power.",
+      "definitions": "The first two exponents are two and the third is four.",
+      "dependencies": "The target uses integer arithmetic and natural powers.",
+      "hypotheses": "There are no constraints on relative order or distinctness.",
+      "nonvacuity": "At index zero the witnesses one, two and zero satisfy the equation.",
+      "quantifiers": "The witnesses are taken jointly for each index.",
+      "scope_and_credit": "The first revision of the MathOverflow question by joro supplies the quantified claim. The two credited comments describe further finite computations.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "33fdbb04689152254fd216b1fdfe2c127e495bb8c19792a48cdd31d32cf1eaab",
+  "repository": "lean4human/L4H-20261227-223850-D974-JoroTwoSquaresAndOneFourthPowerModuloSixteen",
+  "reviewer_operation": "site-review-mA-tyFJHDQJ-TkSDFd0wPNYywXYvODty5gRIEhE-PkE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The question concerns positive integers congruent to five modulo sixteen. The proposed natural index and integer witnesses match that domain and allow zero and negative witnesses, as required by the even powers. The exact frozen declaration passed strict Lean compilation and independent kernel replay. The illustrative representations of five and twenty-one in the reading notes are correct. The related question adds a second fourth power. The probability sentence is a heuristic without a sampling distribution and introduces no additional definite mathematical question.",
+  "source_digest": "a9a7ea2333935544e612320bd9dae34ba47abf4d05b06b31b4e9d68297767500",
+  "target_id": "proposition"
+}
