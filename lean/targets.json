@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "5521e10ab9abf2265c4ec335fdef1778527dec36b4a7f44dbc142a539d4428e3",
-      "source": {
-        "revision": "8a116644da88eb0f35138b7b1186f86287c116e5",
-        "path": "README.md",
-        "sha256": "a9a7ea2333935544e612320bd9dae34ba47abf4d05b06b31b4e9d68297767500",
-        "authors": [
-          "joro"
-        ],
-        "locator": "MathOverflow question 446506, first revision, opening sentence, reported range and Q1.",
-        "prior_credit": "joro posed the question and reported a finite search on MathOverflow. Yaakov Baruch and Will Jagy reported further computations in the comments."
-      },
       "reading": {
         "en": {
           "statement": "For every nonnegative integer $a$, are there integers $x,y,z$ such that\n$$16a+5=x^2+y^2+z^4\\,?$$",
@@ -35,7 +23,43 @@
           "title": "模十六余五的正整数都能写成两个平方与一个四次幂之和吗？",
           "value": "只用一个四次幂和两个平方，能表示哪些剩余类的全部正整数？本题专问模十六余五的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The index begins at zero. Negative indices would give negative numbers, inconsistent with the reported range and the sum of even powers. Zero is allowed in any of the three positions. Equal witnesses are allowed and there is no upper limit on the index.",
+        "correspondence": {
+          "conclusion": "There exist three integers whose first two squares and last fourth power sum to the specified term.",
+          "correspondence": "The universal quantifier on a natural index runs through exactly the intended progression. The cast to the integers makes the equality an integer equality. The three existential quantifiers follow the index so the witnesses may depend on it. The two exponents of two and one exponent of four are fixed. The finite search and the probability heuristic impose no additional hypotheses.",
+          "definitions": "The index is a nonnegative integer. The progression runs through all positive integers with residue five modulo sixteen. Each witness may be any integer.",
+          "hypotheses": "For every natural index, including zero, with no restriction on the prime factors of the corresponding positive integer.",
+          "reviewer": "site-review-mA-tyFJHDQJ-TkSDFd0wPNYywXYvODty5gRIEhE-PkE",
+          "scope": "The index begins at zero. Negative indices would give negative numbers, inconsistent with the reported range and the sum of even powers. Zero is allowed in any of the three positions. Equal witnesses are allowed and there is no upper limit on the index.",
+          "source_statement": "For every nonnegative integer $a$, are there integers $x,y,z$ such that\n$$16a+5=x^2+y^2+z^4\\,?$$"
+        },
+        "dependencies": "Natural indices, inclusion of naturals in the integers, integer addition and multiplication, and natural powers of integers.",
+        "domains": "The index is a nonnegative integer. The progression runs through all positive integers with residue five modulo sixteen. Each witness may be any integer.",
+        "evidence": {
+          "audit_sha256": "efc1fbc4c78b43ba9040973ee141242f39884d988865dfa75d58ac340d0ad3c6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "33fdbb04689152254fd216b1fdfe2c127e495bb8c19792a48cdd31d32cf1eaab"
+        },
+        "nonvacuity": "Five is the sum of the squares of one and two and the fourth power of zero. Twenty one uses the same two squares and the fourth power of two.",
+        "preparer": "site-publication-8a116644da88eb0f35138b7b1186f86287c116e5",
+        "reviewer": "site-review-mA-tyFJHDQJ-TkSDFd0wPNYywXYvODty5gRIEhE-PkE",
+        "source_sha256": "a9a7ea2333935544e612320bd9dae34ba47abf4d05b06b31b4e9d68297767500",
+        "target_digest": "5521e10ab9abf2265c4ec335fdef1778527dec36b4a7f44dbc142a539d4428e3"
+      },
+      "source": {
+        "authors": [
+          "joro"
+        ],
+        "locator": "MathOverflow question 446506, first revision, opening sentence, reported range and Q1.",
+        "path": "README.md",
+        "prior_credit": "joro posed the question and reported a finite search on MathOverflow. Yaakov Baruch and Will Jagy reported further computations in the comments.",
+        "revision": "8a116644da88eb0f35138b7b1186f86287c116e5",
+        "sha256": "a9a7ea2333935544e612320bd9dae34ba47abf4d05b06b31b4e9d68297767500"
+      },
+      "state": "ready",
+      "target_digest": "5521e10ab9abf2265c4ec335fdef1778527dec36b4a7f44dbc142a539d4428e3"
     }
   }
 }
